@@ -1,4 +1,4 @@
-# The report can be found [HERE](http://darrinwillis.github.io/FluenceRenderer)
+# The report can be found [HERE](https://github.com/darrinwillis/FluenceRenderer/wiki/Project-Report)
 ## Fluence Renderer Proposal - Darrin Willis (dswillis)
 This is a 2D fluence renderer, which uses ray tracing to generate realistic looking 2D images simulating light.
 
